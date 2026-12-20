@@ -28,7 +28,7 @@
       
 <blockquote>
 
-I'm a first year student at Queen's University, with a deep interest for AI and Machine Learning. I enjoy building my skills through hands on projects and constant trial and error.
+I'm a second year student at Queen's University, with a deep interest for AI and Machine Learning. I enjoy building my skills through hands on projects and constant trial and error.
 
 I like working on software that challenges me and helps me grow as a developer.
 I’m always looking to learn new tools, improve my problem solving, and simply understand how intelligent systems work.
